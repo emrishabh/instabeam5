@@ -292,7 +292,7 @@ export const ebook = {
   author: "Rishabh Shukla — Founder, MechServi",
   priceCurrent: "₹199",
   priceOriginal: "₹999",
-  href: "https://rishabh18795-rgb.github.io/meta-ads-ebook/",
+  href: "https://emrishabh.github.io/meta-ads-ebook/",
   description:
     "Written for Indian entrepreneurs & Shopify sellers — a step-by-step guide from zero budget to consistent daily sales. Set up your ad account, find your audience, write creatives that convert, and scale from ₹1,000 to ₹50,000 a day, with real campaign numbers behind every chapter.",
 } as const;
